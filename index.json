@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "generated": "2026-12-01T20:59:59+00:00",
+ "files": {
+  "sjr": {
+   "sha256": "a4c8107f0a74f8b63e758824fee3c89c852f45f8d60215e8b2a523381975625f",
+   "bytes": 2631607,
+   "built": "2026-12-01"
+  },
+  "core": {
+   "sha256": "702637cc83ecd545a881c1bd50093ec19bbadfdbf91c1f19c21a4c5bdb267f77",
+   "bytes": 84526,
+   "built": "2026-12-01"
+  },
+  "lists": {
+   "sha256": "917053321d0f46a923b40b9df601f325c861a21e0dc79666e83502bc4d1f75e9",
+   "bytes": 1787691,
+   "built": "2026-12-01"
+  }
+ },
+ "warnings": [
+  "CCF: source failed (404 Client Error: Not Found for url: https://raw.githubusercontent.com/WenyanLiu/CCFrank4dblp/master/data/dataGen.js); keeping the previous data",
+  "CCF: 0 venues (previously 708); keeping the previous data"
+ ]
+}
